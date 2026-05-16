@@ -3,9 +3,10 @@ from discord import app_commands
 from discord.ui import Button, View
 import sqlite3
 import random
+import os
 
 # ================== KONFIGURACJA ==================
-TOKEN = "MTUwNTI1NTM2NzQ1NjU5MjA3Mg.GNfZQA.9ExhtkyVIg7YtE-VpL6HeLh8PnfLajYG4YfwMY"
+TOKEN = os.environ["DISCORD_TOKEN"]
 GUILD_ID = 1505253586458640536
 
 intents = discord.Intents.default()
